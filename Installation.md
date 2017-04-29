@@ -5,3 +5,6 @@ Installation process depends on distribution type and OS.
 * Debian package
 * RPM package
 * MacOS
+
+### Installation using Python
+
