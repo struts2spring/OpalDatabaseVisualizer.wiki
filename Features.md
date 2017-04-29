@@ -1,8 +1,6 @@
 # OpalDatabaseVisualizer
 Database tool for developers,  DBAs and analysts.
 
-
-### Features that are comming soon.
 ### Features that are comming soon.
 
 
